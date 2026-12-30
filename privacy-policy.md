@@ -1,25 +1,66 @@
-## Privacy Policy for Novlix
-Last updated: July 9, 2025
 
-Novlix is a smart travel guide designed to help users explore tourist destinations. We respect your privacy and are committed to providing a safe experience for users of all ages.
+# Privacy Policy for Novlix
 
-## No Personal Data Collection
-We do not collect, store, or share any personal information. The app does not require login or access to user data such as name, email, location, or device ID.
+**Last updated: December 30, 2026**
+
+Novlix is a smart travel guide designed to help users explore tourist destinations. We respect your privacy and are committed to providing a safe and transparent experience.
+
+## Data Collection and Use
+
+Novlix does not require users to create an account or provide personal information such as their name, email address, or phone number to use the app.
+
+However, third-party services integrated into the app, such as Google AdMob, may automatically collect and share the following data:
+
+- Approximate location based on the device's IP address.
+- App interactions, such as app launches, taps, and ad interactions.
+- Crash logs and diagnostic information.
+- Device or other identifiers, including advertising IDs.
+
+This information is used for advertising, analytics, fraud prevention, security, and compliance.
 
 ## External Links
-Novlix provides links to Google Maps and official city websites to assist users with services such as tourist information, SIM card purchases, taxis, or restaurants. These third-party websites are not controlled by Novlix, and we are not responsible for their content or privacy practices. Please review their privacy policies if you visit them.
+
+Novlix provides links to Google Maps and official city websites to assist users with services such as tourist information, SIM card purchases, taxis, or restaurants.
+
+These third-party websites are not controlled by Novlix, and we are not responsible for their content or privacy practices. Please review their privacy policies if you visit them.
 
 ## Advertising
-This app includes non-personalized advertisements from third-party networks like Google AdMob. These ads help support the app but do not use or track any personal user data.
 
-## Children’s Privacy
-Novlix is suitable for users of all ages, including children. We fully comply with COPPA and similar international regulations. The app does not knowingly collect data from children or display inappropriate content.
+Novlix uses Google AdMob to display advertisements and support the app.
+
+Google AdMob may collect and process device information, approximate location, app interactions, and diagnostic data to deliver advertisements, measure ad performance, and prevent fraudulent activity.
+
+Users can manage their advertising identifier through their Android device settings.
+
+For more information, please visit:
+
+- [Google Privacy Policy](https://policies.google.com/privacy)
+- [How Google Uses Information from Sites or Apps That Use Its Services](https://policies.google.com/technologies/partner-sites)
+
+## Children's Privacy
+
+Novlix is designed to provide travel-related information. The app does not require users to create an account or submit personal details.
+
+Parents or guardians who have concerns about their children's privacy can contact us using the email address provided below.
 
 ## Data Security
-As we do not collect any personal information, no user data is stored or processed by us. The app does not access sensitive permissions or services.
+
+We respect the security and privacy of our users. Data collected and transmitted by the Google Mobile Ads SDK is encrypted in transit using secure communication protocols.
+
+## Data Retention and Deletion
+
+Novlix does not maintain a user account database.
+
+Preferences stored locally on the user's device can be removed by clearing the app's data or uninstalling the app.
+
+Data collected by Google AdMob is managed according to Google's privacy and data retention policies.
 
 ## Changes to This Policy
-We may update this Privacy Policy. Any changes will be posted here with a new “Last updated” date. You are encouraged to review this policy periodically.
+
+We may update this Privacy Policy. Any changes will be posted here with a new "Last updated" date. You are encouraged to review this policy periodically.
 
 ## Contact Us
-If you have any questions or concerns regarding this privacy policy, please contact us at: harraqaiead@gmail.com
+
+If you have any questions or concerns regarding this Privacy Policy, please contact us at:
+
+**harraqaiead@gmail.com**
